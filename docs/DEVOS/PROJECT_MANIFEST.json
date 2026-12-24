@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "organization": "MindSparQ-EcoSystem",
+  "repository": "mindsparq-api-intelligence-security-lab",
+  "visibility": "PUBLIC",
+  "description": "",
+  "primary_language": "Unknown",
+  "default_branch": "main",
+  "topics": [
+    "developer-tools",
+    "research",
+    "security-lab"
+  ],
+  "status": "Initial integration; project audit pending",
+  "preserve_existing_architecture": true,
+  "audit_before_modification": true,
+  "no_secrets_in_git": true,
+  "production_deployment_requires_approval": true
+}
